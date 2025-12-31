@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>NASE ADS.CO | Social Media Advertising</title>
+  <style>
+    :root {
+      --primary: #FF2D2D;
+      --secondary: #000;
+      --light: #fff;
+      --gray: #f5f5f5;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: var(--light);
+      color: var(--secondary);
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: var(--primary);
+      padding: 1.5rem 2rem;
+      text-align: center;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .logo {
+      font-size: 3rem;
+      font-weight: bold;
+      letter-spacing: -1px;
+      color: var(--secondary);
+      text-transform: uppercase;
+      position: relative;
+    }
+
+    .logo::after {
+      content: '';
+      display: block;
+      width: 60px;
+      height: 4px;
+      background: var(--secondary);
+      margin: 10px auto;
+    }
+
+    nav {
+      background: var(--secondary);
+      padding: 1rem 0;
+      text-align: center;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: var(--light);
+      text-decoration: none;
+      font-weight: 500;
+      padding: 0.5rem 1rem;
+      border-radius: 4px;
+      transition: background 0.3s;
+    }
+
+    nav a:hover {
+      background: rgba(255,255,255,0.1);
+    }
+
+    main {
+      padding: 2rem;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    section {
+      margin-bottom: 3rem;
+      padding: 2rem;
+      background: var(--gray);
+      border-radius: 8px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    }
+
+    h1, h2, h3 {
+      color: var(--secondary);
+      margin-bottom: 1rem;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+    }
+
+    h2 {
+      font-size: 2rem;
+      color: var(--primary);
+    }
+
+    p {
+      margin-bottom: 1rem;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+
+    .service-card {
+      background: white;
+      padding: 1.5rem;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+      transition: transform 0.3s;
+    }
+
+    .service-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .service-card h3 {
+      color: var(--primary);
+      margin-bottom: 0.5rem;
+    }
+
+    .contact-info {
+      background: var(--primary);
+      color: white;
+      padding: 2rem;
+      text-align: center;
+      border-radius: 8px;
+      margin-top: 2rem;
+    }
+
+    .contact-info p {
+      font-size: 1.2rem;
+      margin: 0.5rem 0;
+    }
+
+    footer {
+      background: var(--secondary);
+      color: white;
+      text-align: center;
+      padding: 1.5rem;
+      margin-top: 2rem;
+    }
+
+    @media (max-width: 768px) {
+      .logo {
+        font-size: 2.2rem;
+      }
+      nav ul {
+        flex-direction: column;
+        gap: 0.5rem;
+      }
+      main {
+        padding: 1rem;
+      }
+      section {
+        padding: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">NASE</div>
+    <p>Social Media Advertising & Web Solutions</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section id="home">
+      <h1>Grow Your Business with NASE ADS.CO</h1>
+      <p>We help small businesses and entrepreneurs scale with targeted social media advertising and free professional websites.</p>
+      <p>Let us handle the ads — you focus on your business.</p>
+    </section>
+
+    <section id="services">
+      <h2>Our Services</h2>
+      <div class="services-grid">
+        <div class="service-card">
+          <h3>Paid Meta Advertising</h3>
+          <p>We create, manage, and optimize your Facebook and Instagram ad campaigns to drive traffic, leads, and sales.</p>
+          <p><strong>Includes:</strong> Audience targeting, A/B testing, performance analytics, and monthly reporting.</p>
+        </div>
+
+        <div class="service-card">
+          <h3>Free Website Building</h3>
+          <p>Get a sleek, mobile-friendly website at no cost. We build it for you — no coding required.</p>
+          <p><strong>Includes:</strong> Domain setup (optional), SEO basics, contact form, and 1 free revision.</p>
+        </div>
+
+        <!-- Add more services here later -->
+        <!-- Example:
+        <div class="service-card">
+          <h3>Coming Soon: TikTok Ads</h3>
+          <p>Reach Gen Z and Millennials with high-converting TikTok campaigns.</p>
+          <p>Available Q1 2026.</p>
+        </div>
+        -->
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Get In Touch</h2>
+      <div class="contact-info">
+        <p>Have questions? Ready to start?</p>
+        <p>Email us anytime at:</p>
+        <p><strong>naseadsco@gmail.com</strong></p>
+        <p>We respond within 24 hours.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 NASE ADS.CO. All rights reserved.</p>
+    <p>Designed for growth. Built for you.</p>
+  </footer>
+</body>
+</html>
